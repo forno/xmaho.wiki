@@ -20,7 +20,7 @@ make install
 
 ```bash
 cd xmaho/build
-cmake ..
+cmake -DENABLE_TEST=ON ..
 make
 ctest
 ```
